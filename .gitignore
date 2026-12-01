@@ -1,0 +1,16 @@
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+!.env.example
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db
